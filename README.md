@@ -14,7 +14,7 @@ You are free to:
 - Browse source code
 - Use the contents in accordance with the project's license
 
-Example:
+git commond Example:
 
 `git clone https://github.com/ni/ni-driver-examples.git`
 
