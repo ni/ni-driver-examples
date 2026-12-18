@@ -1,0 +1,60 @@
+# Visual Studio user and cache files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.csproj.user
+*.vbproj.user
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+ipch/
+*.aps
+
+# Build output (C#, VB.NET, C and C++)
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.ilk
+*.idb
+*.exp
+*.lib
+*.a
+*.so
+*.res
+*.tlog
+*.lastbuildstate
+*.pch
+*.ipch
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Logs, temporary and backup files
+*.log
+*.tmp
+*.bak
+*~
+*.swp
+Thumbs.db
+.DS_Store
