@@ -25,4 +25,4 @@ Language Version:        8.0
 
 Driver Name:             DAQmx
 
-Driver Version:          26.8
+Driver Version:          27.3
